@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Vince · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Vince Hollerman by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Vince">
+<meta property="og:description" content="Part of the Money Coach Vince funnel audit + install plan built for @moneycoachvince by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Vince · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Vince Hollerman</h1>
+  </header>
+
+  
+<p><strong>Prepared:</strong> 2026-05-14
+<strong>Brand:</strong> Money Coach Vince / I Am Your Money Coach
+<strong>Audience tier:</strong> ~194K IG + ~505K TikTok</p>
+<p>This is the architecture document. It maps the current funnel state, the target state, the phase plan, the tech stack, and the integration points. It assumes the five bottlenecks in <a href="bottleneck-analysis.html">bottleneck-analysis</a> and writes to the voice in <a href="copy-strategy.html">copy-strategy</a>.</p>
+<hr />
+<h2>1. Current State Map</h2>
+<pre><code>TikTok (~505K)  ─┐
+Instagram (~194K)─┤
+Facebook / Threads┤──→ link-in-bio ──→ ??? (which link? which site?)
+LinkedIn (thin)  ─┘
+                         │
+              ┌──────────┴───────────┐
+              │                      │
+   thefinancialfreedomplaybook.com   iamyourmoneycoach.com
+   (e-book funnel)                   (membership funnel)
+              │                      │
+   low-ticket e-book          free 3-step assessment
+                                     │
+                              7-day free trial
+                                     │
+                              low recurring membership
+                                     │
+                              (no nurture sequence observable)
+                                     │
+                              ??? → DFY plans / 1:1 (no public funnel)
+
+   &quot;Money System Bootcamp&quot; webinar = standalone page, no funnel around it
+</code></pre>
+<p><strong>Problems visible in the map:</strong>
+- Two front doors. The audience has to guess.
+- No mid-tier between the cheap membership and 1:1.
+- No nurture sequence routing the free-assessment list to paid.
+- Webinar is an orphan page.
+- Long-form channels (YouTube, LinkedIn) underweight beneath a massive short-form reach.</p>
+<h2>2. Target State Map</h2>
+<pre><code>TikTok (~505K)  ─┐
+Instagram (~194K)─┤
+Facebook/Threads ─┤──→ ONE consolidated hub (single domain)
+LinkedIn (built) ─┤         │
+YouTube (built)  ─┘         │
+                            ▼
+                   ┌─────────────────────┐
+                   │  THE OFFER LADDER   │  (one page, one climb)
+                   └─────────────────────┘
+                            │
+   ┌────────────┬───────────┼────────────┬─────────────────┐
+   ▼            ▼           ▼            ▼                 ▼
+ Free        Low-ticket   Recurring    NEW Mid-Tier     High-ticket
+ 3-step      e-book       membership   &quot;Money System&quot;   1:1 / DFY
+ assessment  (Playbook)   (community)  program/cohort   (application)
+   │            │           │            ▲                ▲
+   │            │           │            │                │
+   └──→ NURTURE SEQUENCE ───┴────────────┘                │
+        (multi-touch, segmented, routes up the ladder)     │
+                                                           │
+   WEBINAR FUNNEL (registration → reminders → delivery →   │
+   replay → pitch) ──→ sells the mid-tier ─────────────────┘
+</code></pre>
+<p><strong>One front door. One ladder. Every rung connected. Nurture and webinar do the converting.</strong></p>
+<h2>3. Phase Plan</h2>
+<h3>Phase 1 - Install: Hub + Ladder Architecture (Days 1-7)</h3>
+<ul>
+<li>Single consolidated domain selected and deployed</li>
+<li>Hub page live: who Vince is, the methodology, the founder story, the full ladder rendered on one page</li>
+<li>The Playbook e-book and the membership re-pointed to live on the consolidated hub</li>
+<li>Free 3-step assessment wired as the ladder's base entry point</li>
+<li>High-ticket 1:1 / DFY application gate deployed</li>
+<li>FTC-aware compliance disclaimer in the footer</li>
+<li>All IG / TikTok / Facebook / Threads / LinkedIn bio links re-pointed to the consolidated hub</li>
+<li><strong>One-time setup. Ships in less than 7 days from kickoff.</strong></li>
+</ul>
+<h3>Phase 2 - Install: Mid-Tier Offer + Webinar Funnel (Days 7-21)</h3>
+<ul>
+<li>Mid-tier "Money System" program built from existing IP - self-paced modules + live-cohort version</li>
+<li>Mid-tier landing page, checkout, delivery platform</li>
+<li>Existing "Money System Bootcamp" webinar wired into a full funnel: registration page, confirmation + reminder sequence, delivery (live or evergreen), replay window, pitch-to-offer transition into the mid-tier</li>
+<li>Mid-tier onboarding sequence</li>
+</ul>
+<h3>Phase 3 - Install: Nurture Funnel (Days 14-25, overlaps Phase 2)</h3>
+<ul>
+<li>Multi-touch welcome + nurture sequence off the free 3-step assessment, segmented by what the assessment reveals</li>
+<li>Buyer-nurture sequences for each paid rung (e-book buyers, membership members, mid-tier members)</li>
+<li>Email platform configured, automations live, list segmentation in place</li>
+</ul>
+<h3>Phase 4 - Recurring Engagement: Long-Form Distribution (Week 2+, ongoing monthly)</h3>
+<ul>
+<li>YouTube long-form 1x/week - scripts + title + thumbnail strategy from existing short-form IP; Vince or his team films</li>
+<li>LinkedIn long-form 3-4x/week - written from existing IP in the 9-to-5-professional register</li>
+<li>Monthly repurposing engine: top short-form performers expanded into long-form</li>
+<li>All long-form routes to the consolidated hub</li>
+<li><strong>Ongoing monthly engagement. Compounds.</strong></li>
+</ul>
+<h3>Phase 5 - Post-Install: Paid Traffic + Compound (Year-2 layers)</h3>
+<ul>
+<li>Pixel + analytics installed once the consolidated hub is live, retargeting tags firing</li>
+<li>Paid traffic activated against the now-complete funnel (the funnel has to be complete before paid spend is not wasted)</li>
+<li>Real testimonials collected from mid-tier and webinar cohorts, case-study section built once named graduates exist</li>
+<li>Hero VSL filmed and embedded once warm traffic volume justifies the conversion-rate multiplier</li>
+</ul>
+<h2>4. Tech Stack</h2>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Tool (recommendation, confirm Vince's existing tools Day 1)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Consolidated hub + landing pages</td>
+<td>Static deploy or his existing site builder, brand-themed</td>
+</tr>
+<tr>
+<td>Checkout</td>
+<td>Stripe (e-book, mid-tier self-paced)</td>
+</tr>
+<tr>
+<td>Membership / community delivery</td>
+<td>His existing community platform, or Skool / equivalent</td>
+</tr>
+<tr>
+<td>Mid-tier course delivery</td>
+<td>Course platform (Teachable / Skool / equivalent)</td>
+</tr>
+<tr>
+<td>Email + automation</td>
+<td>His existing email tool, or a platform that supports segmentation + automations</td>
+</tr>
+<tr>
+<td>Assessment tool</td>
+<td>His existing 3-step assessment, wired into the email automation</td>
+</tr>
+<tr>
+<td>Webinar</td>
+<td>Webinar platform supporting live + evergreen + replay windows</td>
+</tr>
+<tr>
+<td>Application gate (1:1 / DFY)</td>
+<td>Typeform or equivalent</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td>Lightweight analytics + pixel for retargeting (Phase 5)</td>
+</tr>
+</tbody>
+</table>
+<h2>5. Integration Points</h2>
+<ul>
+<li><strong>Assessment → email:</strong> the 3-step assessment must hand off directly into the segmented nurture sequence. This is the single most important integration - it is what turns Bottleneck #3 from a leak into a pipeline.</li>
+<li><strong>Webinar → mid-tier:</strong> the webinar funnel's pitch-to-offer transition routes registrants into the mid-tier checkout. Webinar and mid-tier are coupled.</li>
+<li><strong>All bios → consolidated hub:</strong> every social profile link points to one place. No exceptions, no leftover links to the old split domains.</li>
+<li><strong>Long-form → hub → assessment:</strong> YouTube and LinkedIn content all CTA to the consolidated hub, which routes to the free assessment, which routes to the nurture funnel.</li>
+</ul>
+<h2>6. Audience Growth Plan</h2>
+<p>The short-form engine already grows the audience - that is not the constraint. The growth plan here is about <em>converting the reach that already exists</em> and <em>adding the long-form layer that compounds</em>:</p>
+<ol>
+<li>Short-form (IG + TikTok) stays as-is - the reach machine. Only change: bio links re-pointed.</li>
+<li>Long-form (YouTube + LinkedIn) gets built under it - the trust-and-intent layer (Phase 4).</li>
+<li>Email list becomes the owned asset - grown by the assessment, worked by the nurture funnel.</li>
+<li>Paid traffic layered in only after the funnel is complete (Phase 5) so spend is not wasted.</li>
+</ol>
+<h2>7. Sequencing Logic</h2>
+<p>Phase 1 first because every other phase needs the consolidated hub to point to. Phase 2 before Phase 3's webinar-buyer sequences because the webinar needs the mid-tier offer to sell. Phase 4 starts early (Week 2) because distribution compounds and the sooner it starts the sooner it compounds - but it converts best once Phases 1-3 are live for it to route into. Phase 5 last because paid traffic against an incomplete funnel wastes money.</p>
+<p>Banned-phrase note: AG1 universal banned-phrase list applies - see <a href="copy-strategy.html">copy-strategy</a>.</p>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-14 &middot; Built for @moneycoachvince</div>
+  </footer>
+</article>
+
+</body>
+</html>
